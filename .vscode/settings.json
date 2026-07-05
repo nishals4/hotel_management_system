@@ -1,0 +1,6 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.referencedLibraries": [
+        "C:\\Users\\DELL\\OneDrive\\Desktop\\College Academics\\Sem IV\\OSDL Project\\javafx-sdk-21.0.10\\lib\\*.jar"
+    ]
+}

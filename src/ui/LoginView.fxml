@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<!--
+    LoginView.fxml
+    Designed with Scene Builder.
+    Controller: ui.LoginController
+-->
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ui.LoginController"
+      prefHeight="380.0" prefWidth="620.0">
+
+    <!-- ── Left Branding Panel ───────────────────────────────────────── -->
+    <VBox alignment="CENTER" spacing="15.0"
+          style="-fx-background-color: #16527a;"
+          HBox.hgrow="ALWAYS">
+        <padding><Insets topRightBottomLeft="40.0"/></padding>
+
+        <Label fx:id="hotelIcon" text="🏨">
+            <font><Font size="60.0"/></font>
+        </Label>
+
+        <Label text="Hotel" style="-fx-text-fill: white;">
+            <font><Font name="Arial Bold" size="28.0"/></font>
+        </Label>
+
+        <Label text="Management System" style="-fx-text-fill: #a8d4f0;">
+            <font><Font name="Arial" size="14.0"/></font>
+        </Label>
+
+        <Label text="Your comfort, our priority."
+               style="-fx-text-fill: #a8d4f0;">
+            <font><Font name="Arial Bold" size="11.0"/></font>
+        </Label>
+    </VBox>
+
+    <!-- ── Right Login Form Panel ────────────────────────────────────── -->
+    <VBox alignment="CENTER" spacing="20.0"
+          style="-fx-background-color: #f9fafb;"
+          minWidth="340.0"
+          HBox.hgrow="ALWAYS">
+        <padding><Insets top="50.0" right="40.0" bottom="50.0" left="40.0"/></padding>
+
+        <Label text="Welcome Back"
+               style="-fx-text-fill: #2c3e50;">
+            <font><Font name="Arial Bold" size="24.0"/></font>
+        </Label>
+
+        <Label text="Sign in to your admin account"
+               style="-fx-text-fill: gray;">
+            <font><Font name="Arial" size="13.0"/></font>
+        </Label>
+
+        <!-- Form Fields -->
+        <VBox spacing="20.0" maxWidth="400.0" alignment="CENTER">
+
+            <!-- Username -->
+            <VBox spacing="6.0" alignment="CENTER_LEFT">
+                <Label text="Username">
+                    <font><Font name="Arial Bold" size="12.0"/></font>
+                </Label>
+                <TextField fx:id="txtUsername"
+                           promptText="Enter username"
+                           prefHeight="38.0"
+                           style="-fx-background-radius:6; -fx-border-radius:6;
+                                  -fx-border-color:#ccc; -fx-font-size:13px;"/>
+            </VBox>
+
+            <!-- Password -->
+            <VBox spacing="6.0" alignment="CENTER_LEFT">
+                <Label text="Password">
+                    <font><Font name="Arial Bold" size="12.0"/></font>
+                </Label>
+                <PasswordField fx:id="txtPassword"
+                               promptText="Enter password"
+                               prefHeight="38.0"
+                               onAction="#handleLogin"
+                               style="-fx-background-radius:6; -fx-border-radius:6;
+                                      -fx-border-color:#ccc; -fx-font-size:13px;"/>
+            </VBox>
+
+            <!-- Error label -->
+            <Label fx:id="lblError"
+                   style="-fx-text-fill: #e74c3c;"/>
+
+            <!-- Sign In Button -->
+            <Button text="Sign In"
+                    prefWidth="Infinity"
+                    prefHeight="40.0"
+                    onAction="#handleLogin"
+                    style="-fx-background-color:#16527a; -fx-text-fill:white;
+                           -fx-font-weight:bold; -fx-font-size:14px;
+                           -fx-background-radius:6; -fx-cursor:hand;"/>
+
+            <Label text="Default: admin / hotel123"
+                   style="-fx-text-fill: lightgray;">
+                <font><Font name="Arial" size="11.0"/></font>
+            </Label>
+
+        </VBox>
+    </VBox>
+
+</HBox>

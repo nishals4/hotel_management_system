@@ -1,0 +1,4 @@
+@echo off
+cd src
+javac --module-path "C:\Users\DELL\OneDrive\Desktop\College Academics\Sem IV\OSDL Project\javafx-sdk-21.0.10\lib" --add-modules javafx.controls,javafx.graphics,javafx.base,javafx.fxml -d . model\Room.java model\Customer.java data\DataStore.java ui\DashboardTab.java ui\RoomTab.java ui\BookingTab.java ui\ReportsTab.java ui\LoginPage.java ui\LoginController.java ui\DashboardController.java ui\MainApp.java HotelApp.java
+java --module-path "C:\Users\DELL\OneDrive\Desktop\College Academics\Sem IV\OSDL Project\javafx-sdk-21.0.10\lib" --add-modules javafx.controls,javafx.graphics,javafx.base,javafx.fxml HotelApp

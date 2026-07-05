@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run HotelApp",
+            "request": "launch",
+            "mainClass": "HotelApp",
+            "sourcePaths": ["src"],
+            "vmArgs": "--module-path \"C:\\Users\\DELL\\OneDrive\\Desktop\\College Academics\\Sem IV\\OSDL Project\\javafx-sdk-21.0.10\\lib\" --add-modules javafx.controls,javafx.graphics,javafx.base"
+        }
+    ]
+}

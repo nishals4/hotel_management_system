@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<!--
+    DashboardView.fxml
+    Designed with Scene Builder.
+    Controller: ui.DashboardController
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ui.DashboardController"
+      alignment="TOP_CENTER"
+      spacing="30.0"
+      style="-fx-background-color: #f4f6f9;"
+      prefHeight="640.0" prefWidth="920.0">
+    <padding><Insets topRightBottomLeft="40.0"/></padding>
+
+    <!-- Title -->
+    <Label text="Hotel Management System"
+           style="-fx-text-fill: #2c3e50;">
+        <font><Font name="Arial Bold" size="28.0"/></font>
+    </Label>
+
+    <Label text="Live Overview"
+           style="-fx-text-fill: gray;">
+        <font><Font name="Arial" size="15.0"/></font>
+    </Label>
+
+    <!-- Stat Cards Row -->
+    <HBox alignment="CENTER" spacing="25.0">
+
+        <!-- Total Rooms Card -->
+        <VBox alignment="CENTER" spacing="10.0" minWidth="160.0"
+              style="-fx-background-color:#16527a; -fx-background-radius:14;
+                     -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),10,0,0,4);">
+            <padding><Insets top="25.0" right="35.0" bottom="25.0" left="35.0"/></padding>
+            <Label fx:id="lblTotal" text="0"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="30.0"/></font>
+            </Label>
+            <Label text="Total Rooms"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="13.0"/></font>
+            </Label>
+        </VBox>
+
+        <!-- Booked Card -->
+        <VBox alignment="CENTER" spacing="10.0" minWidth="160.0"
+              style="-fx-background-color:#c43a2b; -fx-background-radius:14;
+                     -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),10,0,0,4);">
+            <padding><Insets top="25.0" right="35.0" bottom="25.0" left="35.0"/></padding>
+            <Label fx:id="lblBooked" text="0"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="30.0"/></font>
+            </Label>
+            <Label text="Booked"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="13.0"/></font>
+            </Label>
+        </VBox>
+
+        <!-- Available Card -->
+        <VBox alignment="CENTER" spacing="10.0" minWidth="160.0"
+              style="-fx-background-color:#25a35a; -fx-background-radius:14;
+                     -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),10,0,0,4);">
+            <padding><Insets top="25.0" right="35.0" bottom="25.0" left="35.0"/></padding>
+            <Label fx:id="lblAvailable" text="0"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="30.0"/></font>
+            </Label>
+            <Label text="Available"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="13.0"/></font>
+            </Label>
+        </VBox>
+
+        <!-- Revenue Card -->
+        <VBox alignment="CENTER" spacing="10.0" minWidth="160.0"
+              style="-fx-background-color:#16527a; -fx-background-radius:14;
+                     -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),10,0,0,4);">
+            <padding><Insets top="25.0" right="35.0" bottom="25.0" left="35.0"/></padding>
+            <Label fx:id="lblRevenue" text="Rs.0.00"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="30.0"/></font>
+            </Label>
+            <Label text="Total Revenue"
+                   style="-fx-text-fill:white;">
+                <font><Font name="Arial Bold" size="13.0"/></font>
+            </Label>
+        </VBox>
+
+    </HBox>
+
+    <Label text="Stats update automatically when you open this tab."
+           style="-fx-text-fill: lightgray;">
+        <font><Font name="Arial" size="12.0"/></font>
+    </Label>
+
+</VBox>
